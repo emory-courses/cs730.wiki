@@ -11,9 +11,9 @@
 
 ### 01/27
 
-* To be filled.
-* To be filled.
 * Liyan Xu
+* To be filled.
+* To be filled.
 * To be filled.
 
 ## Synthesis 1
@@ -25,7 +25,7 @@
 
 ### 02/05
 
-* To be filled.
+* Liyan Xu
 * To be filled.
 
 ### 02/10
@@ -42,7 +42,7 @@
 
 ### 02/17
 
-* To be filled.
+* Liyan Xu
 * To be filled.
 * To be filled.
 * To be filled.
@@ -63,7 +63,7 @@
 
 ### 02/26
 
-* To be filled.
+* Liyan Xu
 * To be filled.
 
 ### 03/02
