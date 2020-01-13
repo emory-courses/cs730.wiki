@@ -1,6 +1,6 @@
 # Spring 2020
 
-## Phase 1
+## Synthesis 1
 
 ### 02/03
 
@@ -22,10 +22,12 @@
 * To be filled.
 * To be filled.
 
-## Phase 2
+## Approach
 
 ### 02/17
 
+* To be filled.
+* To be filled.
 * To be filled.
 * To be filled.
 
@@ -33,6 +35,10 @@
 
 * To be filled.
 * To be filled.
+* To be filled.
+* To be filled.
+
+## Synthesis 2
 
 ### 02/24
 
@@ -44,15 +50,28 @@
 * To be filled.
 * To be filled.
 
-## Phase 3
+### 03/02
+
+* To be filled.
+* To be filled.
+
+### 03/04
+
+* To be filled.
+* To be filled.
+
+## Experiment
 
 ### 03/16
 
 * To be filled.
 * To be filled.
+* To be filled.
+* To be filled.
 
 ### 03/18
 
+* To be filled.
 * To be filled.
 * To be filled.
 
