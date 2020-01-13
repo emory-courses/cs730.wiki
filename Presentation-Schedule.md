@@ -13,7 +13,7 @@
 
 * Liyan Xu
 * Jiaying Lu
-* To be filled.
+* Shaun Lim
 * To be filled.
 
 ## Synthesis 1
@@ -31,7 +31,7 @@
 ### 02/10
 
 * Jiaying Lu
-* To be filled.
+* Shaun Lim
 
 ### 02/12
 
@@ -50,7 +50,7 @@
 ### 02/19
 
 * Jiaying Lu
-* To be filled.
+* Shaun Lim
 * To be filled.
 * To be filled.
 
@@ -68,7 +68,7 @@
 
 ### 03/02
 
-* To be filled.
+* Shaun Lim
 * To be filled.
 
 ### 03/04
@@ -88,7 +88,7 @@
 ### 03/18
 
 * Jiaying Lu
-* To be filled.
+* Shaun Lim
 * To be filled.
 * To be filled.
 
@@ -106,7 +106,7 @@
 
 ### 03/30
 
-* To be filled.
+* Shaun Lim
 * To be filled.
 
 ### 04/01
