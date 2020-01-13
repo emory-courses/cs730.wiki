@@ -12,7 +12,7 @@
 ### 01/27
 
 * Liyan Xu
-* To be filled.
+* Jiaying Lu
 * To be filled.
 * To be filled.
 
@@ -30,7 +30,7 @@
 
 ### 02/10
 
-* To be filled.
+* Jiaying Lu
 * To be filled.
 
 ### 02/12
@@ -49,7 +49,7 @@
 
 ### 02/19
 
-* To be filled.
+* Jiaying Lu
 * To be filled.
 * To be filled.
 * To be filled.
@@ -64,7 +64,7 @@
 ### 02/26
 
 * Liyan Xu
-* To be filled.
+* Jiaying Lu
 
 ### 03/02
 
@@ -87,7 +87,7 @@
 
 ### 03/18
 
-* To be filled.
+* Jiaying Lu
 * To be filled.
 * To be filled.
 * To be filled.
@@ -101,7 +101,7 @@
 
 ### 03/25
 
-* To be filled.
+* Jiaying Lu
 * To be filled.
 
 ### 03/30
@@ -118,7 +118,7 @@
 
 ### 04/06
 
-* To be filled.
+* Jiaying Lu
 * To be filled.
 * To be filled.
 * To be filled.
