@@ -1,5 +1,21 @@
 # Spring 2020
 
+## Proposal
+
+### 01/22
+
+* To be filled.
+* To be filled.
+* To be filled.
+* To be filled.
+
+### 01/27
+
+* To be filled.
+* To be filled.
+* To be filled.
+* To be filled.
+
 ## Synthesis 1
 
 ### 02/03
@@ -75,6 +91,8 @@
 * To be filled.
 * To be filled.
 * To be filled.
+
+## Synthesis 3
 
 ### 03/23
 
