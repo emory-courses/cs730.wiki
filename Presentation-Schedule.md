@@ -89,7 +89,7 @@
 
 * Jiaying Lu
 * Shaun Lim
-* To be filled.
+* Liyan Xu.
 * To be filled.
 
 ## Synthesis 3
@@ -102,7 +102,7 @@
 ### 03/25
 
 * Jiaying Lu
-* To be filled.
+* Liyan Xu
 
 ### 03/30
 
@@ -126,7 +126,7 @@
 ### 04/08
 
 * Sarah Fillwock
-* To be filled.
+* Liyan Xu
 * To be filled.
 * To be filled.
 
@@ -141,7 +141,7 @@
 
 ### 04/22
 
-* To be filled.
+* Liyan Xu
 * To be filled.
 * To be filled.
 * To be filled.
