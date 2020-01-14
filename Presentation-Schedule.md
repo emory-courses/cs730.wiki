@@ -5,7 +5,7 @@
 ### 01/22
 
 * Yuting Guo
-* To be filled.
+* Xiangjue Dong
 * Sarah Fillwock
 * To be filled.
 
@@ -21,7 +21,7 @@
 ### 02/03
 
 * Yuting Guo
-* To be filled.
+* Xiangjue Dong
 
 ### 02/05
 
@@ -45,7 +45,7 @@
 * Liyan Xu
 * Yuting Guo
 * Sarah Fillwock
-* To be filled.
+* Xiangjue Dong
 
 ### 02/19
 
@@ -73,7 +73,7 @@
 
 ### 03/04
 
-* To be filled.
+* Xiangjue Dong
 * To be filled.
 
 ## Experiment
@@ -81,7 +81,7 @@
 ### 03/16
 
 * Yuting Guo
-* To be filled.
+* Xiangjue Dong
 * To be filled.
 * To be filled.
 
@@ -97,7 +97,7 @@
 ### 03/23
 
 * Yuting Guo
-* To be filled.
+* Xiangjue Dong
 
 ### 03/25
 
@@ -120,7 +120,7 @@
 
 * Jiaying Lu
 * Yuting Guo
-* To be filled.
+* Xiangjue Dong
 * To be filled.
 
 ### 04/08
@@ -135,7 +135,7 @@
 ### 04/20
 
 * Yuting Guo
-* To be filled.
+* Xiangjue Dong
 * Sarah Fillwock
 * To be filled.
 
