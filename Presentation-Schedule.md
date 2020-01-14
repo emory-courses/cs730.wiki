@@ -6,7 +6,7 @@
 
 * Yuting Guo
 * To be filled.
-* To be filled.
+* Sarah Fillwock
 * To be filled.
 
 ### 01/27
@@ -26,7 +26,7 @@
 ### 02/05
 
 * Liyan Xu
-* To be filled.
+* Sarah Fillwock
 
 ### 02/10
 
@@ -44,7 +44,7 @@
 
 * Liyan Xu
 * Yuting Guo
-* To be filled.
+* Sarah Fillwock
 * To be filled.
 
 ### 02/19
@@ -59,7 +59,7 @@
 ### 02/24
 
 * Yuting Guo
-* To be filled.
+* Sarah Fillwock
 
 ### 02/26
 
@@ -107,7 +107,7 @@
 ### 03/30
 
 * Shaun Lim
-* To be filled.
+* Sarah Fillwock
 
 ### 04/01
 
@@ -125,7 +125,7 @@
 
 ### 04/08
 
-* To be filled.
+* Sarah Fillwock
 * To be filled.
 * To be filled.
 * To be filled.
@@ -136,7 +136,7 @@
 
 * Yuting Guo
 * To be filled.
-* To be filled.
+* Sarah Fillwock
 * To be filled.
 
 ### 04/22
