@@ -7,7 +7,7 @@
 * Yuting Guo
 * Xiangjue Dong
 * Sarah Fillwock
-* To be filled.
+* James Finch
 
 ### 01/27
 
@@ -35,7 +35,7 @@
 
 ### 02/12
 
-* To be filled.
+* James Finch
 * To be filled.
 
 ## Approach
@@ -51,7 +51,7 @@
 
 * Jiaying Lu
 * Shaun Lim
-* To be filled.
+* James Finch
 * To be filled.
 
 ## Synthesis 2
@@ -69,7 +69,7 @@
 ### 03/02
 
 * Shaun Lim
-* To be filled.
+* James Finch
 
 ### 03/04
 
@@ -111,7 +111,7 @@
 
 ### 04/01
 
-* To be filled.
+* James Finch
 * To be filled.
 
 ## Analysis
@@ -121,7 +121,7 @@
 * Jiaying Lu
 * Yuting Guo
 * Xiangjue Dong
-* To be filled.
+* James Finch
 
 ### 04/08
 
@@ -143,5 +143,5 @@
 
 * Liyan Xu
 * Shaun Lim
-* To be filled.
+* James Finch
 * To be filled.
