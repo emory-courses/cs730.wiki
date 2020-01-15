@@ -14,7 +14,7 @@
 * Liyan Xu
 * Jiaying Lu
 * Shaun Lim
-* To be filled.
+* Han He
 
 ## Synthesis 1
 
