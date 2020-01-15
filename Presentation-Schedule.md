@@ -127,7 +127,7 @@
 
 * Sarah Fillwock
 * Liyan Xu
-* To be filled.
+* Shaun Lim
 * To be filled.
 
 ## Final
@@ -142,6 +142,6 @@
 ### 04/22
 
 * Liyan Xu
-* To be filled.
+* Shaun Lim
 * To be filled.
 * To be filled.
