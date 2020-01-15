@@ -36,7 +36,7 @@
 ### 02/12
 
 * James Finch
-* To be filled.
+* Han He
 
 ## Approach
 
@@ -52,7 +52,7 @@
 * Jiaying Lu
 * Shaun Lim
 * James Finch
-* To be filled.
+* Han He
 
 ## Synthesis 2
 
@@ -74,7 +74,7 @@
 ### 03/04
 
 * Xiangjue Dong
-* To be filled.
+* Han He
 
 ## Experiment
 
@@ -90,7 +90,7 @@
 * Jiaying Lu
 * Shaun Lim
 * Liyan Xu.
-* To be filled.
+* Han He
 
 ## Synthesis 3
 
@@ -112,7 +112,7 @@
 ### 04/01
 
 * James Finch
-* To be filled.
+* Han He
 
 ## Analysis
 
@@ -128,7 +128,7 @@
 * Sarah Fillwock
 * Liyan Xu
 * Shaun Lim
-* To be filled.
+* Han He
 
 ## Final
 
@@ -144,4 +144,4 @@
 * Liyan Xu
 * Shaun Lim
 * James Finch
-* To be filled.
+* Han He
